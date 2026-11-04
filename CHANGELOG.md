@@ -6,6 +6,13 @@
  v1.0.0 is the historical baseline and stays in the old format.
 -->
 
+## 2.1.1 (2026-11-04)
+
+
+### Bug Fixes
+
+* **auth:** support Identity API login flow without tokenV1 (#147) (fe65a6b)
+
 ## 2.1.0 (2026-09-14)
 
 
