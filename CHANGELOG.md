@@ -6,6 +6,13 @@
  v1.0.0 is the historical baseline and stays in the old format.
 -->
 
+## 2.1.2 (2026-12-08)
+
+
+### Bug Fixes
+
+* **ui:** harden manual selection panel accessibility and selection races (#158) (a0b3979)
+
 ## 2.1.1 (2026-11-04)
 
 
