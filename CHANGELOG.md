@@ -6,6 +6,13 @@
  v1.0.0 is the historical baseline and stays in the old format.
 -->
 
+## 2.2.1 (2026-12-24)
+
+
+### Bug Fixes
+
+* **uploadhost:** redact turbo token and preserve upload errors (#170) (a12ba78)
+
 ## 2.2.0 (2026-12-24)
 
 
