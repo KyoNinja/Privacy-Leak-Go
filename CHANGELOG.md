@@ -6,6 +6,22 @@
  v1.0.0 is the historical baseline and stays in the old format.
 -->
 
+## 2.2.0 (2026-12-24)
+
+
+### Features
+
+* **profiles:** track expired subscriptions and check public new media (f651c39)
+
+
+### Bug Fixes
+
+* **download:** release migration guard after job completion (#168) (09dbde9)
+* **download:** respect cancellation in manual selections (#169) (1889fab)
+* **migration:** remove empty source directories after moving media (#166) (04e136a)
+* **profiles:** harden expired tracking pagination, baselines, and a11y (4d8bbb8)
+* **profiles:** verify indexed feed files exist on disk before counting (1f6090c)
+
 ## 2.1.2 (2026-12-08)
 
 
