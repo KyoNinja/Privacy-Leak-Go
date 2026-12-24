@@ -6,6 +6,18 @@
  v1.0.0 is the historical baseline and stays in the old format.
 -->
 
+## 2.3.0 (2026-12-24)
+
+
+### Features
+
+* **profiles:** unify library shell across active, expired, and mirror views (1c094b3)
+
+
+### Bug Fixes
+
+* **media:** reject MP4 bodies that exceed the advertised byte range (#179) (b4bdde1)
+
 ## 2.2.2 (2026-12-24)
 
 
