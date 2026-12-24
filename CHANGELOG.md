@@ -6,6 +6,13 @@
  v1.0.0 is the historical baseline and stays in the old format.
 -->
 
+## 2.2.2 (2026-12-24)
+
+
+### Bug Fixes
+
+* **profiles:** reconcile library counts, headers, and expired baselines (e7a4a8a)
+
 ## 2.2.1 (2026-12-24)
 
 
