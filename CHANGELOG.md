@@ -6,6 +6,21 @@
  v1.0.0 is the historical baseline and stays in the old format.
 -->
 
+## 2.4.0 (2026-12-28)
+
+
+### Features
+
+* **updater:** add automatic one-click desktop self-update (d3bb1dd)
+
+
+### Bug Fixes
+
+* **media:** recheck partial MP4 size before resuming range downloads (#187) (12d7b99)
+* **updater:** reset silent flag and invalidate superseded ready files (9f11685)
+* **uploadjob:** stop retaining batch results in the live queue (#188) (49ba4b9)
+* **upload:** reserve manual upload slot during prep and honor cancel (#189) (a90ced8)
+
 ## 2.3.0 (2026-12-24)
 
 
